@@ -71,7 +71,6 @@ function tick() {
 
     clock.textContent = hh + ':' + mm + ':' + ss;
 
-    // 재생이 시작된 뒤, 시간대가 바뀔 때만 곡 교체
     if (started && h !== currentHour) {
         playForHour(h);
     }
@@ -90,11 +89,10 @@ function tick() {
         period = 'night';
     }
 
-    // 현재 시간대 이미지만 보이게
     scenes.forEach(function (img) {
         img.classList.toggle('active', img.id === period);
     });
-}   // ← tick 함수를 닫는 괄호 (이게 빠져 있었어요)
+}
 
 playForHour(new Date().getHours());
 tick();

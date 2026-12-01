@@ -1,7 +1,7 @@
 var playBtn = document.querySelector('#play-btn');
 var nextBtn = document.querySelector('#next-btn');
 
-// 랜덤으로 재생할 음악 목록 (링크 또는 파일 경로를 넣으세요)
+
 var playlist = [
     'https://vgmtreasurechest.com/soundtracks/animal-crossing-let-s-go-to-the-city/umdhyugt/235%20-%20K.K.%20House%20%28Live%29.mp3',
     'https://vgmtreasurechest.com/soundtracks/animal-crossing-let-s-go-to-the-city/hkckpwoe/196%20-%20K.K.%20Cruisin%27%20%28Live%29.mp3',

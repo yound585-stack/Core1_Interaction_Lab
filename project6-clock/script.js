@@ -41,7 +41,7 @@ function playForHour(h) {
         started = true;
     }).catch(function (err) {
         started = false;
-        console.error('재생 실패:', musicByHour[h], err);
+        console.error('fail:', musicByHour[h], err);
         waitForUserGesture();
     });
 }

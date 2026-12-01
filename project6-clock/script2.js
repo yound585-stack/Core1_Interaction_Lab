@@ -24,7 +24,7 @@ function playRandom() {
     lastIndex = index;
     audio.src = playlist[index];
     audio.play().catch(function (err) {
-        console.error('재생 실패:', playlist[index], err);
+        console.error('fail:', playlist[index], err);
     });
 }
 

@@ -49,10 +49,10 @@ section {
 
 .icon2 {
   position: absolute;
-  left: 37%;
-  top: 5%;
+  left: 40%;
+  top: 10%;
   z-index: 3;
-  scale: 40%;
+  scale: 35%;
   transform: rotate(20deg);
   transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
 }
@@ -62,11 +62,11 @@ section {
 
 .icon3 {
   position: absolute;
-  left: 32%;
-  top: 26%;
+  left: 30%;
+  top: 18%;
   z-index: 4;
-  scale: 60%;
-  transform: rotate(-7deg);
+  scale: 25%;
+  transform: rotate(-12deg);
   transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
 }
 .icon3:hover {
@@ -107,6 +107,18 @@ section {
   transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
 }
 .icon6:hover {
+  transform: translateZ(50px);
+}
+.icon7 {
+  position: absolute;
+  left: 16%;
+  top: -27%;
+  z-index: 12;
+  scale: 10%;
+  transform: rotate(25deg);
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.icon7:hover {
   transform: translateZ(50px);
 }
 .sticker1 {

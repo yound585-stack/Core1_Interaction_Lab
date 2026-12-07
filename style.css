@@ -121,12 +121,24 @@ section {
 .icon7:hover {
   transform: translateZ(50px);
 }
+.icon8 {
+  position: absolute;
+  left: 30%;
+  top: -141%;
+  z-index: 1;
+  scale: 11%;
+  transform: rotate(9deg);
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.icon8:hover {
+  transform: translateZ(50px);
+}
 .sticker1 {
   position: absolute;
-  left: 5%;
-  top: -1%;
+  left: 28%;
+  top: 16%;
   z-index: 5;
-  scale: 40%;
+  scale: 35%;
   transform: rotate(8deg);
 }
 .sticker2 {
@@ -168,8 +180,39 @@ section {
 }
 .sticker7 {
   position: absolute;
-  left: -5%;
-  top: 15%;
+  left: 28%;
+  top: 50%;
   z-index: 8;
+  scale: 80%;
+  transform: rotate(10deg);
+}
+.sticker8 {
+  position: absolute;
+  left: 25.5%;
+  top: 47%;
+  z-index: 10;
+  scale: 15%;
+  transform: rotate(20deg);
+}
+.sticker9 {
+  position: absolute;
+  left: -6%;
+  top: 30%;
+  z-index: 1;
+  scale: 6%;
+}
+.sticker10 {
+  position: absolute;
+  left: -5.7%;
+  top: 34%;
+  z-index: 1;
+  scale: 6%;
+  transform: rotate(10deg);
+}
+.sticker11 {
+  position: absolute;
+  left: -7.5%;
+  top: 14%;
+  z-index: 1;
   scale: 10%;
 }
